@@ -1,0 +1,1 @@
+# 如何处理 gdb 的debug pin?

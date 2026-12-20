@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "5a2c6ea599fb3178",
+    "type": "split",
+    "children": [
+      {
+        "id": "f539491427fceea7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "312410f5e4b74e08",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "FPGA/F0-板卡资源了解.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "F0-板卡资源了解"
+            }
+          },
+          {
+            "id": "1cdf8f6903174016",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "FPGA/F1-工作流.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "F1-工作流"
+            }
+          },
+          {
+            "id": "99c243806b4b066c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "FPGA/F2-FPGA原理.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "F2-FPGA原理"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0b6bb936edfba345",
+    "type": "split",
+    "children": [
+      {
+        "id": "a4704be533225a5c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "85f141ba568cd44f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "28ad17ffc6df3615",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 276.5
+  },
+  "right": {
+    "id": "54f117105ffbc237",
+    "type": "split",
+    "children": [
+      {
+        "id": "6203e38341e37f3a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "360b74970fb393b9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "FPGA/F2-FPGA原理.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false
+    }
+  },
+  "active": "360b74970fb393b9",
+  "lastOpenFiles": [
+    "FPGA/F0-板卡资源了解.md",
+    "FPGA/F1-工作流.md",
+    "FPGA/F2-FPGA原理.md",
+    "ysyx/PA/PA4/1-多道程序.md",
+    "ysyx/C/C8-答辩总结.md",
+    "FPGA",
+    "ysyx/Linux-software/gdb.md",
+    "ysyx/Linux-software/git.md",
+    "assets/ysyx/PA/PA4/1-多道程序/1-多道程序-buggy-ra.png",
+    "ysyx/Z/Z2-NEMU优化.md",
+    "集电部门/A0-初步设想.md",
+    "ysyx/Z/Z3-计算机架构.md",
+    "ysyx/Z/Z1-流水线.md",
+    "OS/NJU24/绪论/数学视角.md",
+    "ysyx/Linux-software/tr.md",
+    "ysyx/Linux-software/tmux.md",
+    "ysyx/Linux-software/nvim-pack.md",
+    "ysyx/Linux-software/linux.md",
+    "ysyx/Linux-software/compiler.md",
+    "ysyx/Linux-software/C.md",
+    "ysyx/Linux-software/nvim.md",
+    "ysyx/Linux-software/make.md",
+    "ysyx/Linux-software/linux_tool.docx",
+    "ysyx/Linux-software/grep.md",
+    "ysyx/Linux-software/find.md",
+    "ysyx/Linux-software/bear.md",
+    "ysyx/Linux-software/bash.md",
+    "ysyx/Linux-software",
+    "mess/OS_科普.docx",
+    "mess/nu_24OS.docx",
+    "mess",
+    "ysyx/mess/~$OS_科普.docx",
+    "ysyx/B/B0-优化npc的代码框架.md",
+    "school/paper.md",
+    "assets/school/paper/paper-N.png",
+    "assets/school/paper",
+    "assets/school",
+    "assets/school/paper/欧姆接触.png",
+    "assets/ysyx/入学复习/F/F-mux.png",
+    "assets/ysyx/入学复习/F/F_24decode.png",
+    "assets/免听/iofunc/iofunc_fread_fwrite.png",
+    "学习小组/未命名",
+    "assets/ysyx/PA/PA4/1-多道程序/1-多道程序-my-chart.png",
+    "assets/ysyx/PA/PA4/1-多道程序/1-多道程序-dataflow-of.png",
+    "assets/ysyx/C/C6-优化/C6-优化-good!!.png",
+    "assets/ysyx/C/C6-优化/C6-优化-mul.png",
+    "未命名.canvas",
+    "未命名 2.canvas",
+    "未命名 3.canvas",
+    "未命名 1.canvas"
+  ]
+}

@@ -1,0 +1,4 @@
+# setting
+
+## alias
+vg vb 
